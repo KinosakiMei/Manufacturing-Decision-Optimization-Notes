@@ -10,7 +10,10 @@
 Thumbs.db
 desktop.ini
 
-# Large raw files (uncomment if you don't want PDFs/videos pushed to GitHub)
-# Courses/*/00-Raw-Materials/*.pdf
-# Courses/*/00-Raw-Materials/*.pptx
-# Courses/*/00-Raw-Materials/*.mp4
+# Large raw files (keep Git repository lightweight for clean markdown diffs)
+Courses/*/00-Raw-Materials/**/*.pdf
+Courses/*/00-Raw-Materials/*.pdf
+Courses/*/00-Raw-Materials/**/*.pptx
+Courses/*/00-Raw-Materials/*.pptx
+Courses/*/00-Raw-Materials/**/*.mp4
+Courses/*/00-Raw-Materials/*.mp4
