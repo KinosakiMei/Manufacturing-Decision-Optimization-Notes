@@ -1,0 +1,16 @@
+# Obsidian local workspace state (device-specific, do not sync)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/graph.json
+.obsidian/cache
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large raw files (uncomment if you don't want PDFs/videos pushed to GitHub)
+# Courses/*/00-Raw-Materials/*.pdf
+# Courses/*/00-Raw-Materials/*.pptx
+# Courses/*/00-Raw-Materials/*.mp4

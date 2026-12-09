@@ -1,0 +1,55 @@
+/*
+ * Course Review Vault Typography & Reading Comfort Snippet
+ * English / Latin: Palatino Linotype
+ * Chinese: KaiTi (楷体)
+ * Works seamlessly with Tokyo Night theme (and default dark/light themes).
+ */
+
+body {
+  --font-text-theme: "Palatino Linotype", "Book Antiqua", Palatino, "KaiTi", "楷体", "STKaiti", "Kaiti SC", serif;
+  --font-text-override: "Palatino Linotype", "Book Antiqua", Palatino, "KaiTi", "楷体", "STKaiti", "Kaiti SC", serif;
+  --font-monospace-theme: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+}
+
+/* Comfortable line height and paragraph spacing for mixed EN/ZH + LaTeX */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+.markdown-preview-view p {
+  margin-bottom: 0.9em;
+}
+
+/* Keep LaTeX display formulas clean and centered with breathing room */
+.math.math-block {
+  margin: 1.1em 0;
+  overflow-x: auto;
+}
+
+/* Subtle emphasis for internal wikilinks (Knowledge Cards) */
+.markdown-preview-view a.internal-link,
+.cm-s-obsidian span.cm-hmd-internal-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+/* Cleaner callout spacing for Boundary Checks, Intuition, and Pitfalls */
+.callout {
+  margin: 1.1em 0;
+  border-radius: 6px;
+}
+
+/* Tables with generous cell padding for method comparisons */
+.markdown-preview-view table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.1em 0;
+}
+
+.markdown-preview-view th,
+.markdown-preview-view td {
+  padding: 0.55em 0.8em;
+}
