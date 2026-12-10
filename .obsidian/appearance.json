@@ -1,6 +1,5 @@
 {
   "accentColor": "#7aa2f7",
-  "baseTheme": "dark",
   "cssTheme": "",
   "textFontFamily": "Palatino Linotype, KaiTi, 楷体, STKaiti, serif",
   "monospaceFontFamily": "JetBrains Mono, Cascadia Code, Consolas, monospace",
@@ -10,5 +9,6 @@
   ],
   "showViewHeader": true,
   "nativeMenus": true,
-  "translucency": false
+  "translucency": false,
+  "showRibbon": true
 }

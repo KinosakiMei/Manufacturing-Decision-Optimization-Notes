@@ -1,33 +1,34 @@
-# Course Review Vault (AI + Obsidian 课程复习模板库)
+# 课程复习知识库（Obsidian 双层笔记）
 
-这是一个面向大学专业课学习与考前突击的 **双层 Obsidian 知识库模板**，配合 `AGENTS.md` 中的写作规范与 diff 迭代工作流，可快速复用到任意理工科或专业课程。
+本仓库为 **Obsidian 纯笔记版** 课程复习仓库（不含原版课件 PDF，体积极轻），已内置深色模式、英文字体 `Palatino Linotype` + 中文楷体混排与自定义排版 CSS，同学下载后用 Obsidian 打开即可获得完全一致的阅读体验。
 
-## 核心特点
+## 当前收录课程
 
-- **完全免费**：仅使用 Obsidian 免费本体、免费社区主题（Tokyo Night）与免费社区插件（Quiet Outline），配合 Git / GitHub 私有仓库实现 0 成本多端同步与版本回溯。
-- **双层分层结构**：主线 **专题导览文档** 串联全局，细节下沉到 **知识卡片**（`[[双链]]` 点击即看、返回即回主线），考前搭配 **例题与真题库** 分类巩固。
-- **去 AI 味写作规范**：内置于 [`AGENTS.md`](./AGENTS.md)，强调 Technical Blog 脉络、问题驱动、推导优先、追问机制与边界检验，禁用破折号与夸张修饰，英文术语不附括号翻译。
-- **越写越顺手的 Diff 闭环**：手动精修每个课程的第一篇导览，让 AI 通过 `git diff` 提炼个人写法追加进 `AGENTS.md`，之后只需轻负担把关主线导览文档。
+- **《制造系统决策与优化》（规划论全范围：第 2、3、5、7、8 章）** → [`Courses/Manufacturing-Decision-Optimization/00-课程总览.md`](./Courses/Manufacturing-Decision-Optimization/00-课程总览.md)
+  - **7 篇专题速通导览**（`01-Guides/`）：线性规划、单纯形表与大 M/两阶段法、对偶理论与对偶单纯形法、灵敏度分析与参数规划、线性目标规划、非线性规划与 SUMT、动态规划。
+  - **23 张底层推导卡片**（`02-Cards/`）：正文双链一键下钻查看详细公式与证明，`Alt + ←` 返回主线。
+  - **课堂例题 + 29/29 全部课后习题精解**（`03-Exam-Bank/`）：打开 `00-全部课后习题清单.md` 可逐题跳转解析并打勾复盘。
 
-## 快速开始
+## 同学如何打开（3 步开箱即用）
 
-1. 打开 Obsidian，选择 **「打开本地仓库 (Open folder as vault)」**，选中本文件夹。
-2. 在 Obsidian 中打开 `00-Vault使用与配置指南.md`，按步骤花 1 分钟免费安装 **Tokyo Night** 主题和 **Quiet Outline** 插件。
-3. 新建一门课程的复习目录：
-   ```powershell
-   .\scripts\new-course.ps1 -CourseName "Linear-Algebra" -CourseTitle "线性代数" -Prerequisites "高中数学"
-   ```
-4. 将课件、手写 PDF、前辈笔记或课堂转录稿放入 `Courses/<课程名>/00-Raw-Materials/`，在 AI 中引用 `AGENTS.md` 开始生成专题规划与第一篇导览。
+1. 点击本页右上角绿色按钮 **Code → Download ZIP**（或执行 `git clone`），将压缩包**完整解压**到本地文件夹。
+2. 安装并打开免费软件 **[Obsidian](https://obsidian.md/)**。
+3. 选择 **「打开本地仓库（Open folder as vault）」**，选中解压出来的最外层文件夹，进入 `Courses/Manufacturing-Decision-Optimization/00-课程总览.md` 即可开始复习。
 
-## 目录结构
+## 仓库目录结构
 
 ```text
 course-review-vault/
-├── AGENTS.md                        # AI 写作规范、双层结构约束与四步迭代工作流
-├── 00-Vault使用与配置指南.md          # Obsidian 主题/插件配置步骤与常用 AI 指令模板
-├── _Templates/                      # Obsidian 一键插入模板（总览/导览/卡片/例题）
-├── scripts/
-│   └── new-course.ps1               # 一键生成新课程复习目录脚本
+├── .obsidian/                           # 已配置好的外观、字体、排版 CSS 与核心插件设置
+├── AGENTS.md                            # AI 写作规范与双层知识库协作流程
+├── 00-Vault使用与配置指南.md              # Obsidian 进阶配置指南（Tokyo Night / Quiet Outline）
+├── _Templates/                          # Obsidian 笔记模板
+├── scripts/new-course.ps1               # 新建其他课程目录脚本
 └── Courses/
-    └── Example-Course-Template/     # 完整示例：展示导览、卡片、例题双链联动与排版效果
+    ├── Manufacturing-Decision-Optimization/   # 《制造系统决策与优化》规划论完整复习库
+    │   ├── 00-课程总览.md
+    │   ├── 01-Guides/                   # 7 篇速通导览
+    │   ├── 02-Cards/                    # 23 张底层推导卡片
+    │   └── 03-Exam-Bank/                # 7 篇课堂例题 + 5 篇课后作业精解 + 29 题总清单
+    └── Example-Course-Template/         # 模板示例课程
 ```
